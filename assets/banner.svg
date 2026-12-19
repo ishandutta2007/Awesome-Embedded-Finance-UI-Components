@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Embedded Finance UI Components Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1e"/>
+      <stop offset="50%" stop-color="#111b36"/>
+      <stop offset="100%" stop-color="#0d1526"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.5"/>
+
+  <!-- Animated Orbs (Background) -->
+  <circle cx="220" cy="100" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="100;130;100" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="220" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="220;180;220" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Flow Lines (Background) -->
+  <path d="M 0 260 Q 300 210 600 250 T 1200 220" fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-dasharray="10 8" opacity="0.45">
+    <animate attributeName="stroke-dashoffset" from="0" to="-36" dur="2.5s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 0 70 Q 350 110 700 60 T 1200 90" fill="none" stroke="url(#accentGrad)" stroke-width="1.5" stroke-dasharray="8 8" opacity="0.3">
+    <animate attributeName="stroke-dashoffset" from="0" to="32" dur="3s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Foreground Text & Pills (Always on top) -->
+  <g id="foreground">
+    <rect x="60" y="54" width="1200" height="212" fill="none"/>
+    <text x="600" y="135" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="42" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Embedded Finance UI Components
+    </text>
+    <text x="600" y="180" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="19" font-weight="400" fill="#cbd5e1">
+      White-Label Banking UIs, Drop-In Widgets &amp; Self-Hosted Fintech Component Libraries
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(275, 212)">
+      <rect x="0" y="0" width="145" height="32" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
+      <text x="72.5" y="21" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#38bdf8">White-Label UI</text>
+
+      <rect x="165" y="0" width="155" height="32" rx="16" fill="#0f172a" stroke="#818cf8" stroke-width="1.2"/>
+      <text x="242.5" y="21" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#818cf8">Drop-In Widgets</text>
+
+      <rect x="340" y="0" width="145" height="32" rx="16" fill="#0f172a" stroke="#34d399" stroke-width="1.2"/>
+      <text x="412.5" y="21" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#34d399">Open-Source</text>
+
+      <rect x="505" y="0" width="145" height="32" rx="16" fill="#0f172a" stroke="#f472b6" stroke-width="1.2"/>
+      <text x="577.5" y="21" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#f472b6">BaaS &amp; Payments</text>
+    </g>
+  </g>
+</svg>

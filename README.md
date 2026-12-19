@@ -1,26 +1,41 @@
-# Awesome-Embedded-Finance-UI-Components
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Embedded Finance UI Components — White-Label Banking UIs, Drop-In Widgets & Self-Hosted Fintech Component Libraries" width="100%"/>
+</p>
 
-## Top Embedded Finance UI Components Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Embedded-Finance-UI-Components/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Embedded-Finance-UI-Components?style=flat-square&logo=github" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Embedded-Finance-UI-Components/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Embedded-Finance-UI-Components?style=flat-square&logo=github" alt="GitHub forks"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on White-Label Banking UIs, Drop-In Widgets & Self-Hosted Fintech Component Libraries*  
-**Last updated: March 2026**
+# 🏦 Awesome Embedded Finance UI Components
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Embedded Finance UI Components**. These tools help platforms embed banking, payments, and card management interfaces directly into their own products—covering everything from drop-in white-label banking apps and Stripe's Connect components to open-source Flutter and React component libraries that let you own the entire frontend stack.
+**Curated List of Embedded Finance UI Components, White-Label Banking UIs, Drop-In Payment Widgets & Self-Hosted Fintech Component Libraries**  
+*Last updated: March 2026*
 
-**Examples** include Stripe Embedded Components, Unit White-Label UI, Plaid Link, Bank UI Kit, Flowlet, and Capital UI Kit (the category leaders).
+This repository tracks notable **SaaS platforms** and **open-source GitHub projects** for **Embedded Finance UI Components**. Whether you are building embedded banking, payments, card issuing, or account-linking experiences, this guide helps fintech engineers and product teams compare managed drop-in UIs (Stripe Embedded Components, Plaid Link, Unit White-Label UI) against self-hosted open-source fintech component libraries (Hyperswitch, Bank UI Kit, Flowlet, Capital UI Kit).
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted fintech UI components, open-source banking widgets, and community-driven embedded finance frontends—ideal for fintech builders seeking data sovereignty, avoiding per-viewer or per-account fees, and maintaining full control over the user experience. The open-source landscape is genuinely functional: **Bank UI Kit** provides 173 themeable Flutter components for retail and Islamic banking , **Flowlet** delivers a complete React 19 embedded finance dashboard with wallet, cards, and compliance features , and **Capital UI Kit** offers MIT-licensed financial widgets with Zod schemas and JSON layouts .
+**Why open-source?** Open-source embedded finance frontends give builders full data sovereignty, eliminate per-viewer or per-account UI fees, and provide complete control over UX, accessibility, and theming.
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [💻 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+---
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global **embedded finance market** is estimated at **$116.7 billion to $189.2 billion in 2026** (up from ~$100B–$149B in 2025), growing at a **16%–30% CAGR** as vertical SaaS platforms, marketplaces, and non-financial apps integrate banking, payments, and lending directly into their user flows. The sector is **moderately fragmented** rather than winner-take-all: while major infrastructure leaders like Stripe, Plaid, Adyen, and Marqeta command significant share in core payments and connectivity, hundreds of specialized BaaS providers, regional sponsor-bank enablers, and open-source UI kits compete across vertical niches.
+
+---
+
+## ☁️ SaaS / Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -28,46 +43,72 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 | **[Plaid Link](https://plaid.com/docs/link/)** | Drop-in bank account linking flow for Web, iOS, Android, React Native, and Flutter handling credential validation, MFA, OAuth redirects, and Embedded Link. | $0/mo platform fee (Pay-as-you-go: per-product fees per connected account/request); Growth/Custom annual plans available. | Free Sandbox (unlimited test items); Free Trial Plan ($0/mo) capped at 10 real Production Items. | $8.0B valuation (Feb 2026); $546M ARR (2025) |
 | **[Unit White-Label UI](https://unit.co/)** | Drop-in white-label banking web component (`<unit-elements-white-label-app>`) for Banking & BillPay with JSON language overrides, theming, push provisioning, and React Native/iOS SDKs. | Custom enterprise contract (no public price sheet; combines platform fees, per-account/tx fees, and sponsor bank rev-share). | Free forever Sandbox environment (full production replica with unlimited API/simulation testing; production requires KYC/KYB & contract). | $1.2B valuation (Series C); >$100B annual tx volume |
 
-## Open-Source GitHub Projects
+---
 
-- **[Bank UI Kit](https://github.com/sayed3li97/bank-ui-kit)**  
-  **The most complete open-source Flutter component library for digital banking.** **173 components across 23 modules**—accounts, payments, cards, onboarding/KYC, PFM, lending, rewards, Islamic banking, business-banking approvals, disputes, secure messaging, statements . **Backend-agnostic**: data in through constructors, events out through callbacks; nothing in `lib/` opens a network connection or depends on a state-management package . **Four built-in themes**: Studio (editorial, petrol-green), Voltage (dark-native, violet-cyan gradient), Bloom (coral, consumer-friendly), Heritage (Islamic-banking ready with Shariah badges and profit-rate labels) . **Rebranding is a constructor argument**—`BankThemeData` and `BankTokens` serialize back to JSON . **WCAG 2.1 AA gates enforced in CI**; **RTL + Arabic-Indic numerals** first-class . **Flagship reference app**: Meridian, a complete banking product suite built entirely from the kit's widgets . **Best for Flutter teams** wanting a production-grade, themeable banking UI without building 173 components from scratch.
+## 💻 Open-Source GitHub Projects
 
-- **[Flowlet Web Frontend](https://github.com/QuantSingularity/Flowlet)**  
-  **The most complete open-source React embedded finance platform UI.** **React 19, TypeScript, Redux Toolkit, Tailwind CSS v4** . **Feature-based structure**: dashboard, wallet, cards, transactions, analytics, budgeting, AI (chat, fraud detection), security, settings, compliance (GDPR, audit trail, PCI), and workflow designer . **Demo mode** works without a backend using demo credentials . **Optimistic UI** for immediate form feedback . **CSS custom properties** design tokens in `globals.css` for consistent theming . **Shadcn/Radix UI primitives** for accessible components . **Best for React teams** wanting a full-featured embedded finance dashboard UI to adapt or learn from—not a drop-in component library, but a complete reference implementation.
+*Sorted by GitHub star count (descending):*
 
-- **[Capital UI Kit](https://www.npmjs.com/package/capital-ui-kit)**  
-  **MIT-licensed financial widgets with Zod schemas and JSON layouts.** **Components**: `PaymentTimeline` (vertical audit trail, horizontal checkout stepper, card hero view), `SavingsGoalTracker` (currency formatting, relative time estimation, automatic "Goal Reached" state), `PrivacyBadge`, `StatusBadge`, `OmniInput`, `HoldToConfirmButton`, `FinancialCalculator` . **Plain CSS with zero-specificity selectors**—any CSS you write overrides without `!important`; Tailwind v4 utilities win by default . **CSS variables** for theming inner parts (e.g., `--ui-pb-bg`, `--pt-accent`) . **Zod schemas** document every component as JSON Schema; **layouts are plain JSON** validated before use . **Best for teams wanting small, composable financial widgets** with a schema-first approach and no framework lock-in.
+- **[Hyperswitch](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+  🚀 **Open-source payment orchestration platform & unified checkout UI (Rust / Web).** Provides modular backend routing and a customizable, embeddable payment sheet / checkout widget that unifies multiple payment processors under a single UI.
 
-- **[Plaid Link Android](https://github.com/plaid/plaid-link-android)**  
-  **Official open-source Android SDK for Plaid Link.** **Drop-in module** handling credential validation, MFA, and error handling without passing sensitive PII to your server . **`link_token`** created server-side; **`android_package_name`** registered in Plaid Dashboard . **Gradle dependency**: `com.plaid.link:sdk-core` . **Reference implementation** in Java and Kotlin . **Best for Android teams** needing bank account connectivity with Plaid's proven UX.
+- **[stripe-connect-furever-demo](https://github.com/stripe/stripe-connect-furever-demo)** [![GitHub stars](https://img.shields.io/github/stars/stripe/stripe-connect-furever-demo?style=social&color=white)](https://github.com/stripe/stripe-connect-furever-demo/stargazers)  
+  🐾 **Official open-source Stripe Connect Embedded Components reference app.** Demonstrates embedded onboarding, payouts, payments, and account management UIs in a full-stack marketplace/SaaS template.
 
-- **[solid-plaid-link](https://github.com/dsnchz/solid-plaid-link)**  
-  **SolidJS wrapper for Plaid Link with OAuth-safe token caching.** **`createPlaidLink`** hook for full lifecycle control; **`<PlaidEmbeddedLink />`** for iframe-based embedded UI . **Automatic token caching** (sessionStorage by default) survives OAuth redirects and avoids repeated backend calls . **`receivedRedirectUri`** resumes sessions after OAuth . **Configurable cache** with custom storage, key, and expiration buffer . **Best for SolidJS teams** wanting Plaid Link integration with OAuth resilience built in.
+- **[Plaid Link Android](https://github.com/plaid/plaid-link-android)** [![GitHub stars](https://img.shields.io/github/stars/plaid/plaid-link-android?style=social&color=white)](https://github.com/plaid/plaid-link-android/stargazers)  
+  🤖 **Official open-source Android SDK for Plaid Link.** Drop-in module (`com.plaid.link:sdk-core`) handling credential validation, MFA, and OAuth without passing sensitive PII to your server, with Java and Kotlin reference implementations.
 
-### Additional Strong Open-Source Options
+- **[stripe-pwa-elements](https://github.com/hideokamoto/stripe-pwa-elements)** [![GitHub stars](https://img.shields.io/github/stars/hideokamoto/stripe-pwa-elements?style=social&color=white)](https://github.com/hideokamoto/stripe-pwa-elements/stargazers)  
+  🧩 **Framework-agnostic Web Components for Stripe payment UI elements.** Wraps Card, Payment Element, Express Checkout, and Address components so they work natively across React, Vue, Svelte, or plain HTML.
 
-- **bank_ui_kit (Flutter)** — **Themeable Flutter UI component library for mobile banking** with RTL awareness, privacy-aware widgets, and WCAG 2.1 AA gates . **Best as a reference for accessible fintech UI patterns** in Flutter .
-- **Flowlet** and **Capital UI Kit** represent two ends of the open-source spectrum: **Flowlet is a complete application**, while **Capital UI Kit is a set of composable widgets** with schema validation . **Validate whether you need a full dashboard (Flowlet), a component library (Bank UI Kit, Capital UI Kit), or a specific integration SDK (Plaid Link)** before committing.
+- **[Nivomoney](https://github.com/1mb-dev/nivomoney)** [![GitHub stars](https://img.shields.io/github/stars/1mb-dev/nivomoney?style=social&color=white)](https://github.com/1mb-dev/nivomoney/stargazers)  
+  🏛️ **Open-source neobank & embedded finance blueprint.** Features Go microservices, a Postgres double-entry ledger, and a React frontend dashboard for accounts, transfers, and transaction history.
 
-**Frameworks for building custom systems**: Choose **Bank UI Kit** for Flutter mobile banking, **Flowlet** as a React dashboard reference, and **Capital UI Kit** for small composable widgets. For bank linking, **Plaid Link** (Web/iOS/Android) or **solid-plaid-link** (SolidJS) provide the drop-in flow.
+- **[solid-plaid-link](https://github.com/dsnchz/solid-plaid-link)** [![GitHub stars](https://img.shields.io/github/stars/dsnchz/solid-plaid-link?style=social&color=white)](https://github.com/dsnchz/solid-plaid-link/stargazers)  
+  ⚡ **SolidJS wrapper for Plaid Link with OAuth-safe token caching.** Provides `createPlaidLink` hook and `<PlaidEmbeddedLink />` with automatic `sessionStorage` token caching that survives OAuth redirects.
 
-## How to Contribute
+- **[Flowlet Web Frontend](https://github.com/QuantSingularity/Flowlet)** [![GitHub stars](https://img.shields.io/github/stars/QuantSingularity/Flowlet?style=social&color=white)](https://github.com/QuantSingularity/Flowlet/stargazers)  
+  ⚛️ **Complete open-source React 19 embedded finance dashboard UI.** Built with TypeScript, Redux Toolkit, Tailwind CSS v4, and Shadcn/Radix UI primitives—covering wallet, cards, transactions, analytics, compliance (GDPR/PCI), and demo mode.
 
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
+- **[Bank UI Kit](https://github.com/sayed3li97/bank-ui-kit)** [![GitHub stars](https://img.shields.io/github/stars/sayed3li97/bank-ui-kit?style=social&color=white)](https://github.com/sayed3li97/bank-ui-kit/stargazers)  
+  📱 **173 themeable Flutter components across 23 banking modules.** Backend-agnostic, WCAG 2.1 AA tested, RTL + Arabic-Indic numerals first-class, with 4 built-in themes (Studio, Voltage, Bloom, Heritage) and the Meridian reference app.
 
-Star the repo if you find it useful!
-
-## Disclaimer
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-- Embedded finance UI components handle sensitive financial data and user credentials; enforce PCI DSS compliance where card data is involved, and ensure components inherit your platform's authentication and authorization model.
-- **The line between "component library" and "complete app" matters.** **Bank UI Kit is a component library**—you compose widgets into an app you already own; it is backend-agnostic and does not open network connections . **Flowlet is a complete dashboard application**—useful as a reference but not a drop-in component . **Stripe Embedded Components and Unit White-Label UI are managed UI**—Stripe and Unit maintain the screens, but you are bound to their platform and pricing . **Plaid Link is a specific integration flow**, not a general UI kit—it solves bank linking, not banking interfaces . **Capital UI Kit is a small set of widgets** with Zod schemas and JSON layouts—useful for specific financial UI patterns but not a full suite . **Validate whether you need a managed UI (Stripe, Unit), a component library (Bank UI Kit, Capital UI Kit), or a reference application (Flowlet)** before committing.
+- **[Capital UI Kit](https://www.npmjs.com/package/capital-ui-kit)** *(npm package)*  
+  📦 **MIT-licensed financial widgets with Zod schemas and JSON layouts.** Includes `PaymentTimeline`, `SavingsGoalTracker`, `PrivacyBadge`, `StatusBadge`, `OmniInput`, `HoldToConfirmButton`, and `FinancialCalculator` with zero-specificity CSS.
 
 ---
 
-**Made for fintech developers, frontend engineers, and organizations building embedded finance interfaces.**  
-Let's make embedded finance UI components more open, themeable, and developer-friendly.
+## 🤝 How to Contribute
+
+1. Fork the repo.
+2. Add or update entries in `README.md` (follow the existing table/list format).
+3. Include: name, link, 1–2 sentence description, and whether it is SaaS or open-source.
+4. Submit a Pull Request with a short explanation.
+
+---
+
+## 📈 Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Embedded-Finance-UI-Components&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Embedded-Finance-UI-Components&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Embedded Finance UI Components**! 🙏  
+If you found this curated list helpful:
+- ⭐ **Star** this repository
+- 🍴 **Fork** it to customize for your team
+- 📢 **Share** it with fellow fintech builders and frontend engineers
+- ☕ **Buy me a coffee** / sponsor my work on the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- Embedded finance UI components handle sensitive financial data and user credentials; enforce PCI DSS compliance where card data is involved, and ensure components inherit your platform's authentication and authorization model.
+- **Managed UI vs. Component Library vs. Reference App:** Stripe Embedded Components, Plaid Link, and Unit White-Label UI are managed UIs tied to their respective platforms; Bank UI Kit and Capital UI Kit are composable component libraries; Flowlet and Nivomoney are full-stack/frontend reference applications.
+
+---
+
+**Made for fintech developers, frontend engineers, and organizations building embedded finance interfaces.**
