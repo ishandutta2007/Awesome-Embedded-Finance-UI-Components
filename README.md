@@ -1,6 +1,6 @@
 # Awesome-Embedded-Finance-UI-Components
 
-# Top Embedded Finance UI Components Ecosystem
+## Top Embedded Finance UI Components Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on White-Label Banking UIs, Drop-In Widgets & Self-Hosted Fintech Component Libraries*  
