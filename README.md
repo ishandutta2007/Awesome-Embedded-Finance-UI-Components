@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Embedded-Finance-UI-Components/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Embedded-Finance-UI-Components?style=flat-square&logo=github" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Embedded-Finance-UI-Components/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Embedded-Finance-UI-Components?style=flat-square&logo=github" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Embedded-Finance-UI-Components/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Embedded-Finance-UI-Components?style=flat-square&logo=github" alt="GitHub forks"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -47,30 +47,30 @@ The global **embedded finance market** is estimated at **$116.7 billion to $189.
 
 ## 💻 Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending):*
+*Sorted by GitHub Stars_Count (descending):*
 
-- **[Hyperswitch](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+- **[Hyperswitch](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   🚀 **Open-source payment orchestration platform & unified checkout UI (Rust / Web).** Provides modular backend routing and a customizable, embeddable payment sheet / checkout widget that unifies multiple payment processors under a single UI.
 
-- **[stripe-connect-furever-demo](https://github.com/stripe/stripe-connect-furever-demo)** [![GitHub stars](https://img.shields.io/github/stars/stripe/stripe-connect-furever-demo?style=social&color=white)](https://github.com/stripe/stripe-connect-furever-demo/stargazers)  
+- **[stripe-connect-furever-demo](https://github.com/stripe/stripe-connect-furever-demo)** [![GitHub_Stars](https://img.shields.io/github/stars/stripe/stripe-connect-furever-demo?style=social&color=white)](https://github.com/stripe/stripe-connect-furever-demo/stargazers)  
   🐾 **Official open-source Stripe Connect Embedded Components reference app.** Demonstrates embedded onboarding, payouts, payments, and account management UIs in a full-stack marketplace/SaaS template.
 
-- **[Plaid Link Android](https://github.com/plaid/plaid-link-android)** [![GitHub stars](https://img.shields.io/github/stars/plaid/plaid-link-android?style=social&color=white)](https://github.com/plaid/plaid-link-android/stargazers)  
+- **[Plaid Link Android](https://github.com/plaid/plaid-link-android)** [![GitHub_Stars](https://img.shields.io/github/stars/plaid/plaid-link-android?style=social&color=white)](https://github.com/plaid/plaid-link-android/stargazers)  
   🤖 **Official open-source Android SDK for Plaid Link.** Drop-in module (`com.plaid.link:sdk-core`) handling credential validation, MFA, and OAuth without passing sensitive PII to your server, with Java and Kotlin reference implementations.
 
-- **[stripe-pwa-elements](https://github.com/hideokamoto/stripe-pwa-elements)** [![GitHub stars](https://img.shields.io/github/stars/hideokamoto/stripe-pwa-elements?style=social&color=white)](https://github.com/hideokamoto/stripe-pwa-elements/stargazers)  
+- **[stripe-pwa-elements](https://github.com/hideokamoto/stripe-pwa-elements)** [![GitHub_Stars](https://img.shields.io/github/stars/hideokamoto/stripe-pwa-elements?style=social&color=white)](https://github.com/hideokamoto/stripe-pwa-elements/stargazers)  
   🧩 **Framework-agnostic Web Components for Stripe payment UI elements.** Wraps Card, Payment Element, Express Checkout, and Address components so they work natively across React, Vue, Svelte, or plain HTML.
 
-- **[Nivomoney](https://github.com/1mb-dev/nivomoney)** [![GitHub stars](https://img.shields.io/github/stars/1mb-dev/nivomoney?style=social&color=white)](https://github.com/1mb-dev/nivomoney/stargazers)  
+- **[Nivomoney](https://github.com/1mb-dev/nivomoney)** [![GitHub_Stars](https://img.shields.io/github/stars/1mb-dev/nivomoney?style=social&color=white)](https://github.com/1mb-dev/nivomoney/stargazers)  
   🏛️ **Open-source neobank & embedded finance blueprint.** Features Go microservices, a Postgres double-entry ledger, and a React frontend dashboard for accounts, transfers, and transaction history.
 
-- **[solid-plaid-link](https://github.com/dsnchz/solid-plaid-link)** [![GitHub stars](https://img.shields.io/github/stars/dsnchz/solid-plaid-link?style=social&color=white)](https://github.com/dsnchz/solid-plaid-link/stargazers)  
+- **[solid-plaid-link](https://github.com/dsnchz/solid-plaid-link)** [![GitHub_Stars](https://img.shields.io/github/stars/dsnchz/solid-plaid-link?style=social&color=white)](https://github.com/dsnchz/solid-plaid-link/stargazers)  
   ⚡ **SolidJS wrapper for Plaid Link with OAuth-safe token caching.** Provides `createPlaidLink` hook and `<PlaidEmbeddedLink />` with automatic `sessionStorage` token caching that survives OAuth redirects.
 
-- **[Flowlet Web Frontend](https://github.com/QuantSingularity/Flowlet)** [![GitHub stars](https://img.shields.io/github/stars/QuantSingularity/Flowlet?style=social&color=white)](https://github.com/QuantSingularity/Flowlet/stargazers)  
+- **[Flowlet Web Frontend](https://github.com/QuantSingularity/Flowlet)** [![GitHub_Stars](https://img.shields.io/github/stars/QuantSingularity/Flowlet?style=social&color=white)](https://github.com/QuantSingularity/Flowlet/stargazers)  
   ⚛️ **Complete open-source React 19 embedded finance dashboard UI.** Built with TypeScript, Redux Toolkit, Tailwind CSS v4, and Shadcn/Radix UI primitives—covering wallet, cards, transactions, analytics, compliance (GDPR/PCI), and demo mode.
 
-- **[Bank UI Kit](https://github.com/sayed3li97/bank-ui-kit)** [![GitHub stars](https://img.shields.io/github/stars/sayed3li97/bank-ui-kit?style=social&color=white)](https://github.com/sayed3li97/bank-ui-kit/stargazers)  
+- **[Bank UI Kit](https://github.com/sayed3li97/bank-ui-kit)** [![GitHub_Stars](https://img.shields.io/github/stars/sayed3li97/bank-ui-kit?style=social&color=white)](https://github.com/sayed3li97/bank-ui-kit/stargazers)  
   📱 **173 themeable Flutter components across 23 banking modules.** Backend-agnostic, WCAG 2.1 AA tested, RTL + Arabic-Indic numerals first-class, with 4 built-in themes (Studio, Voltage, Bloom, Heritage) and the Meridian reference app.
 
 - **[Capital UI Kit](https://www.npmjs.com/package/capital-ui-kit)** *(npm package)*  
